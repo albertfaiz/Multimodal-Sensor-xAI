@@ -1,0 +1,4 @@
+model,CV_RMSE,best_params
+LGB,1.4552,"{""subsample"": 0.6, ""reg_lambda"": 15.0, ""reg_alpha"": 0, ""num_leaves"": 127, ""n_estimators"": 1500, ""min_child_samples"": 10, ""max_depth"": 14, ""learning_rate"": 0.05, ""colsample_bytree"": 0.6}"
+XGB,1.4575,"{""subsample"": 0.8, ""reg_lambda"": 1.0, ""reg_alpha"": 0.1, ""n_estimators"": 2000, ""min_child_weight"": 5, ""max_depth"": 8, ""learning_rate"": 0.02, ""gamma"": 0, ""colsample_bytree"": 0.4}"
+RF,1.4946,"{""n_estimators"": 1800, ""min_samples_split"": 2, ""min_samples_leaf"": 1, ""max_samples"": 0.95, ""max_features"": ""sqrt"", ""max_depth"": 50}"
